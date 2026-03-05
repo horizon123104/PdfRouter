@@ -1,0 +1,53 @@
+# ==========================================
+# PdfRouter 依赖包
+# ==========================================
+# 安装方法：pip install -r requirements.txt
+
+# ==========================================
+# 核心依赖
+# ==========================================
+
+# PDF 处理
+PyMuPDF>=1.23.0
+
+# HTTP 请求
+requests>=2.31.0
+urllib3>=2.0.0
+
+# LLM 客户端
+openai>=1.0.0
+
+# 环境变量管理
+python-dotenv>=1.0.0
+
+# Doc2X 官方库 (如使用 Doc2X 解析)
+pdfdeal>=0.0.8
+
+# ==========================================
+# OCR (可选)
+# ==========================================
+# PaddleOCR 需要额外安装 paddlepaddle
+# pip install paddlepaddle
+# paddlepaddle-gpu (推荐，如有 GPU)
+
+# paddlepaddle>=2.5.0
+# paddleocr>=2.7.0
+
+# ==========================================
+# 开发依赖 (可选)
+# ==========================================
+# pytest>=7.0.0
+# black>=23.0.0
+# flake8>=6.0.0
+
+# ==========================================
+# 说明
+# ==========================================
+# 1. 基础功能只需安装核心依赖
+# 2. OCR 功能需要额外安装 paddlepaddle
+# 3. Doc2X 功能需要安装 pdfdeal
+# 4. 建议使用虚拟环境：
+#    python -m venv venv
+#    venv\Scripts\activate  (Windows)
+#    source venv/bin/activate  (Linux/Mac)
+#    pip install -r requirements.txt

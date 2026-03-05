@@ -1,0 +1,58 @@
+# ==========================================
+# Auto-RAG-Curator .gitignore
+# ==========================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 环境变量（包含敏感信息）
+.env
+
+# 临时文件
+temp_fragments/
+*.tmp
+
+# 输出文件（可选，根据需求决定是否提交）
+# output/
+# correction_tasks/
+
+# 测试文件
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 系统文件
+.DS_Store
+Thumbs.db
